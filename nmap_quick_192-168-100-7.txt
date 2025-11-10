@@ -1,0 +1,13 @@
+# Nmap 7.95 scan initiated Sat Nov  8 09:44:17 2025 as: /usr/lib/nmap/nmap -Pn -p 22,80,443 -oN /home/noctyr/lab01/nmap_quick_192-168-100-7.txt --reason -vv 192.168.100.7
+Nmap scan report for 192.168.100.7
+Host is up, received arp-response (0.00056s latency).
+Scanned at 2025-11-08 09:44:17 +0330 for 1s
+
+PORT    STATE    SERVICE REASON
+22/tcp  filtered ssh     no-response
+80/tcp  filtered http    no-response
+443/tcp filtered https   no-response
+MAC Address: D0:39:57:9E:3E:53 (Liteon Technology)
+
+Read data files from: /usr/share/nmap
+# Nmap done at Sat Nov  8 09:44:18 2025 -- 1 IP address (1 host up) scanned in 1.44 seconds

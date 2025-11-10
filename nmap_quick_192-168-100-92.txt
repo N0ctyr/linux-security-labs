@@ -1,0 +1,13 @@
+# Nmap 7.95 scan initiated Sat Nov  8 09:46:32 2025 as: /usr/lib/nmap/nmap -Pn -p 22,80,443 -oN /home/noctyr/lab01/nmap_quick_192-168-100-92.txt --reason -vv 192.168.100.92
+Nmap scan report for 192.168.100.92
+Host is up, received arp-response (0.041s latency).
+Scanned at 2025-11-08 09:46:33 +0330 for 0s
+
+PORT    STATE  SERVICE REASON
+22/tcp  closed ssh     reset ttl 64
+80/tcp  closed http    reset ttl 64
+443/tcp closed https   reset ttl 64
+MAC Address: F2:0C:6F:47:B1:A2 (Unknown)
+
+Read data files from: /usr/share/nmap
+# Nmap done at Sat Nov  8 09:46:33 2025 -- 1 IP address (1 host up) scanned in 0.29 seconds

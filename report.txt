@@ -1,0 +1,21 @@
+=== Log analysis for: /home/noctyr/huntops/security/auth.log ===
+Date: 2025-11-10T20:36:51+03:30
+
+Total failed attempts: 5
+Total accepted logins: 1
+
+--- Top failed IPs (count ip) ---
+      3 192.168.1.23
+      1 172.16.0.45
+      1 10.0.0.55
+
+--- Users with failed attempts (count user) ---
+      2 alice
+      1 root
+      1 bob
+      1 admin
+
+--- Accepted logins (count ip) ---
+      1 10.0.0.55
+
+Report saved to: /home/noctyr/lab01/report.txt

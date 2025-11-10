@@ -1,0 +1,38 @@
+# 🧠 Incident Analysis Report
+
+## 📅 Date
+Mon 20 Oct 17:08:50 +0330 2025
+
+## 🧩 Overview
+This report analyzes authentication logs from /home/hunter/huntops/security/auth.log
+
+---
+
+## 🔍 Findings
+- Total failed SSH login attempts: 5
+- Total successful (Accepted) SSH logins: 1
+- Unique source IPs with failed attempts: 3
+- Top offender (most failed attempts):       3 192.168.1.23
+- Suspicious IPs (>=2 failed attempts):
+  - 192.168.1.23 - 3
+
+---
+
+## 🔍 Evidence (sample extracts)
+
+\n# Sample lines will be below
+\n
+---
+
+## 🧾 Summary Table (from failed_summary.txt)
+
+IP,FailedAttempts
+192.168.1.23,3
+172.16.0.45,1
+10.0.0.55,1
+
+---
+
+## 🧩 Conclusion & Recommendations
+- Investigate suspicious IPs; consider temporary block in lab: sudo ufw deny from <IP>
+- Enable fail2ban, disable password auth, use SSH keys.
